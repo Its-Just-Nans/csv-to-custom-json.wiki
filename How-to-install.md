@@ -1,4 +1,4 @@
-## How to use this node_modules ?
+# How to use this node_modules ?
 
 First have [Node](https://nodejs.org/) installed. If it's isn't the case, you can download it on the [official website](https://nodejs.org/en/download/)
 
@@ -17,7 +17,7 @@ Then if you want to use it, you can for example copy and paste this code :
 ```js
 const converter = require("csv")
 
-converter("myfile.csv", )
+const result = await converter("myfile.csv", )
 
 ```
 

@@ -1,4 +1,6 @@
-To use options, you need to add a third paramters which is an object with options.
+# How to do
+
+To use options, you need to add a third paramters which is an object with options
 
 Example :
 
@@ -12,7 +14,7 @@ For options, when I say `boolean`, in reality, it can be any `true` value of jav
 
 You can see [examples](#examples) to help you !
 
-#### Debug
+## Debug
 
 > - name: `debug`
 > - default: `false`
@@ -22,7 +24,7 @@ This options show the parsed result of your schema (can be useful sometimes)
 
 This options also allow log from the function (example, a mistake)
 
-#### Separator
+## Separator
 
 > - name: `separator`
 > - default: `,`
@@ -30,7 +32,7 @@ This options also allow log from the function (example, a mistake)
 
 `.csv` stands for "Comma Separated Values", but if you're a rebel, this options is made for you :)
 
-#### Parse
+## Parse
 
 > - name: `parse`
 > - default: `true`
@@ -43,10 +45,53 @@ With this function all is string
 <details>
 <summary>Example</summary>
 
+The file :
+
+```text
+num1;num2;num3
+1;2;3
+4;5;6
+7;8;9
+```
+
+The code
+
+```javascript
+const schema = {
+    num1: "",
+    num2: "",
+    num3: ""
+};
+return parseFile(linkFile, schema, {
+    separator: ";"
+});
+```
+
+The result
+
+```json
+[
+    {
+        "num1":"1",
+        "num2":"2",
+        "num3":"3",
+    },
+    {
+        "num1":"4",
+        "num2":"5",
+        "num3":"6",
+    },
+    {
+        "num1":"7",
+        "num2":"8",
+        "num3":"9",
+    },
+]
+```
 
 </details>
 
-#### Line Call Back
+## Line Call Back
 
 > - name: `lineCallBack`
 > - default: `null`
@@ -54,7 +99,7 @@ With this function all is string
 
 It activate the callBack after each line, can be useful if ou want to do a insert in database (for example)
 
-#### Call Back Force
+## Call Back Force
 
 > - name: `callBackForce`
 > - default: `false`
@@ -62,7 +107,7 @@ It activate the callBack after each line, can be useful if ou want to do a inser
 
 This options allow you to force taking the result of the call back even if it's `undefined` or `null`
 
-#### Array Parse
+## Array Parse
 
 > - name: `arrayParse`
 > - default: `true`
@@ -70,7 +115,7 @@ This options allow you to force taking the result of the call back even if it's 
 
 This options allow you to disable the parsing in an array.
 
-#### Override First Line
+## Override First Line
 
 > - name: `overrideFirstLine`
 > - default: `false`
