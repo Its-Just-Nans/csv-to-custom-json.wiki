@@ -40,6 +40,12 @@ This function desactivate the parsing of values: `function`, `int`, `float`, `st
 
 With this function all is string
 
+<details>
+<summary>Example</summary>
+
+
+</details>
+
 #### Line Call Back
 
 > - name: `lineCallBack`
