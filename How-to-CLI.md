@@ -12,6 +12,7 @@ Here is the `package.json`
    "scripts": {
         "cli": "csv-to-custom-json YOUR_OPTIONS..."
     },
+}
 ```
 > Legend :
 >
