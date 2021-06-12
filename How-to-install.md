@@ -1,5 +1,3 @@
-# Documentation
-
 ## How to use this node_modules ?
 
 First have [Node](https://nodejs.org/) installed. If it's isn't the case, you can download it on the [official website](https://nodejs.org/en/download/)
